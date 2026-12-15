@@ -2,9 +2,9 @@
   "required": true,
   "minVersion": "0.8",
   "package": "com.rdvdev2.disablecustomworldsadvice.mixin",
-  "compatibilityLevel": "JAVA_21",
+  "compatibilityLevel": "JAVA_25",
   "client": [
-    "MixinIntegratedServerLoader"
+    "MixinWorldOpenFlows"
   ],
   "injectors": {
     "defaultRequire": 1
